@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 13px system-ui, sans-serif; width: 300px; padding: 12px; }
+    label { display: block; margin-bottom: 8px; }
+    textarea { width: 100%; height: 90px; box-sizing: border-box; }
+    input[type=number] { width: 50px; }
+    small { color: #666; display: block; margin: 4px 0 8px; }
+  </style>
+</head>
+<body>
+  <label><input type="checkbox" id="enabled"> <span data-i18n="popupHideNonBundle"></span></label>
+  <label><span data-i18n="popupPages"></span>
+    <input type="number" id="pages" min="1" max="10"></label>
+  <label for="kw" data-i18n="popupKeywords"></label>
+  <textarea id="kw" data-i18n-placeholder="popupKeywordsPlaceholder"></textarea>
+  <small data-i18n="popupKeywordsHelp"></small>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+{
+  "extName": {
+    "message": "AliBundleFinder"
+  },
+  "extDescription": {
+    "message": "Mostra solo i Bundle Deals nelle ricerche di AliExpress e ordina per prezzo più pagine di risultati."
+  },
+  "actionTitle": {
+    "message": "AliBundleFinder"
+  },
+  "bannerCount": {
+    "message": "Bundle Deals: $BUNDLES$ su $TOTAL$ risultati",
+    "placeholders": {
+      "bundles": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "showAll": {
+    "message": "Mostra tutto"
+  },
+  "bundlesOnly": {
+    "message": "Solo bundle"
+  },
+  "sortButton": {
+    "message": "Ordina $PAGES$ pagine per prezzo",
+    "placeholders": {
+      "pages": {
+        "content": "$1"
+      }
+    }
+  },
+  "loading": {
+    "message": "Carico…"
+  },
+  "pageProgress": {
+    "message": "Pagina $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "reopenResults": {
+    "message": "Risultati"
+  },
+  "includeShipping": {
+    "message": "Includi spedizione"
+  },
+  "close": {
+    "message": "Chiudi"
+  },
+  "resultCount": {
+    "message": "$COUNT$ prodotti, dal più economico",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "failedPages": {
+    "message": " ($COUNT$ pagine non caricate)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceNA": {
+    "message": "Prezzo n.d."
+  },
+  "freeShipping": {
+    "message": "Spedizione gratuita"
+  },
+  "shippingCost": {
+    "message": "+ $COST$ spedizione (tot. $TOTAL$)",
+    "placeholders": {
+      "cost": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "shippingNA": {
+    "message": "Spedizione n.d."
+  },
+  "bundleTag": {
+    "message": "Bundle"
+  },
+  "popupHideNonBundle": {
+    "message": "Nascondi i prodotti che non sono Bundle Deals"
+  },
+  "popupPages": {
+    "message": "Pagine da caricare per “Ordina per prezzo” (1–10):"
+  },
+  "popupKeywords": {
+    "message": "Parole chiave extra per riconoscere i bundle (una per riga)"
+  },
+  "popupKeywordsPlaceholder": {
+    "message": "es. offerte combinate"
+  },
+  "popupKeywordsHelp": {
+    "message": "Se una card contiene questo testo, viene trattata come bundle. Si applica subito."
+  }
+}

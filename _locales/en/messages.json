@@ -1,0 +1,113 @@
+{
+  "extName": {
+    "message": "AliBundleFinder"
+  },
+  "extDescription": {
+    "message": "Shows only Bundle Deals in AliExpress search results and sorts several pages of results by price."
+  },
+  "actionTitle": {
+    "message": "AliBundleFinder"
+  },
+  "bannerCount": {
+    "message": "Bundle Deals: $BUNDLES$ of $TOTAL$ results",
+    "placeholders": {
+      "bundles": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "showAll": {
+    "message": "Show all"
+  },
+  "bundlesOnly": {
+    "message": "Bundles only"
+  },
+  "sortButton": {
+    "message": "Sort $PAGES$ pages by price",
+    "placeholders": {
+      "pages": {
+        "content": "$1"
+      }
+    }
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "pageProgress": {
+    "message": "Page $CURRENT$/$TOTAL$…",
+    "placeholders": {
+      "current": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "reopenResults": {
+    "message": "Results"
+  },
+  "includeShipping": {
+    "message": "Include shipping"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "resultCount": {
+    "message": "$COUNT$ products, cheapest first",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "failedPages": {
+    "message": " ($COUNT$ pages failed to load)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "priceNA": {
+    "message": "Price n/a"
+  },
+  "freeShipping": {
+    "message": "Free shipping"
+  },
+  "shippingCost": {
+    "message": "+ $COST$ shipping (total $TOTAL$)",
+    "placeholders": {
+      "cost": {
+        "content": "$1"
+      },
+      "total": {
+        "content": "$2"
+      }
+    }
+  },
+  "shippingNA": {
+    "message": "Shipping n/a"
+  },
+  "bundleTag": {
+    "message": "Bundle"
+  },
+  "popupHideNonBundle": {
+    "message": "Hide products that are not Bundle Deals"
+  },
+  "popupPages": {
+    "message": "Pages to load for “Sort by price” (1–10):"
+  },
+  "popupKeywords": {
+    "message": "Extra keywords to detect bundles (one per line)"
+  },
+  "popupKeywordsPlaceholder": {
+    "message": "e.g. bundle offer"
+  },
+  "popupKeywordsHelp": {
+    "message": "If a card contains this text, it is treated as a bundle. Applies immediately."
+  }
+}
