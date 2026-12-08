@@ -209,10 +209,20 @@
     if (b) return b;
     b = document.createElement('div');
     b.id = BANNER_ID;
-    b.innerHTML = '<div class="abf-row"><span data-r="msg"></span></div>' +
-      '<div class="abf-row"><button type="button" data-r="filter"></button>' +
-      '<button type="button" data-r="sort"></button>' +
-      '<button type="button" data-r="reopen"></button></div>';
+    const row1 = document.createElement('div');
+    row1.className = 'abf-row';
+    const msg = document.createElement('span');
+    msg.dataset.r = 'msg';
+    row1.appendChild(msg);
+    const row2 = document.createElement('div');
+    row2.className = 'abf-row';
+    for (const r of ['filter', 'sort', 'reopen']) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.dataset.r = r;
+      row2.appendChild(btn);
+    }
+    b.append(row1, row2);
     b.querySelector('[data-r=reopen]').textContent = t('reopenResults');
     b.querySelector('[data-r=filter]').addEventListener('click', () => { showAll = !showAll; process(); });
     b.querySelector('[data-r=sort]').addEventListener('click', startCollect);

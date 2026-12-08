@@ -9,6 +9,8 @@ The interface is available in **English** and **Italian** (it follows your Firef
 
 > **Project status:** experimental. AliExpress changes its page structure often, so bundle detection and price parsing may stop working without notice. Bug reports and pull requests are welcome.
 
+> **Disclaimer:** AliBundleFinder is an independent project. It is not affiliated with, endorsed by or sponsored by AliExpress or Alibaba Group.
+
 ## Installation (temporary)
 
 1. Download or clone this repository.
